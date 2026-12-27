@@ -1,3 +1,5 @@
+<img src="logo.png" alt="SpeakStone X Spoken" width="128">
+
 # SpeakStone X Spoken - Retail - Quests 5: Dragonflight to Midnight
 
 A voice pack for [Spoken](https://github.com/rusty-key/spoken-wow), by SpeakStone. Voices similar to the in-game characters. Unofficial; not affiliated with Blizzard Entertainment.
@@ -13,7 +15,7 @@ A voice pack for [Spoken](https://github.com/rusty-key/spoken-wow), by SpeakSton
 ## Install
 
 1. Install Spoken 3.17.0 or later (the first version whose quests, books, places and bosses run on Retail).
-2. Unzip `SpokenCommunity_speakstonequests5.zip` into `World of Warcraft\_retail_\Interface\AddOns`, or install it from Spoken Manager's Community page once it is listed there.
+2. Unzip `SpokenCommunity_speakstonequests5.zip` into `World of Warcraft\_retail_\Interface\AddOns`, or install it from Spoken Manager's Community page.
 3. Log in. The pack puts **English (SpeakStone)** first in Spoken's voices on each character, once, and says so in chat. To change the order, or take it out, use Spoken's settings > **Language**.
 
 Every SpeakStone pack joins the same voice, so install as many as you like.
@@ -31,6 +33,6 @@ For Retail only: these packs do not work in WoW Forever, Classic Era or the Anni
 | [SpeakStone X Spoken - Retail - Quests 5: Dragonflight to Midnight](https://github.com/dandwhelan/SpeakStone_X_Spoken_Retail_Quests5) (this one) | Dragonflight quests (Shared 6,078 lines)<br>The War Within quests (Alliance 73, Horde 73, Shared 4,923 lines)<br>Midnight quests (Alliance 45, Horde 55, Shared 3,807 lines) | 884 MB |
 | [SpeakStone X Spoken - Retail - Gossip](https://github.com/dandwhelan/SpeakStone_X_Spoken_Retail_Gossip) | NPC greetings and gossip from every expansion: 19,756 lines, 9,640 NPCs | 912 MB |
 | [SpeakStone X Spoken - Retail - Books](https://github.com/dandwhelan/SpeakStone_X_Spoken_Retail_Books) | Books, letters and plaques from every expansion: 1,070 books, 2,877 pages | 337 MB |
-| [SpeakStone X Spoken - Retail - Lore](https://github.com/dandwhelan/SpeakStone_X_Spoken_Retail_Lore) | Lore: 225 zone stories, 6,070 area stories, 244 dungeon, raid and delve stories (35 delves), 1,259 boss stories | 809 MB |
+| [SpeakStone X Spoken - Retail - Lore](https://github.com/dandwhelan/SpeakStone_X_Spoken_Retail_Lore) | Lore: 225 zone stories, 6,070 area stories, 239 dungeon, raid and delve stories (35 delves), 1,259 boss stories | 812 MB |
 
 SpeakStone's own add-on: [SpeakStone_Main](https://github.com/dandwhelan/SpeakStone_Main).
